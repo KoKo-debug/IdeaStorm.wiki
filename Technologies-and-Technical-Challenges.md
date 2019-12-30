@@ -1,0 +1,1 @@
+Users should be able to drag/drop posts, increase board size based on number of children posts, and clearly indicate popularity of posts at a glance
