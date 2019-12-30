@@ -1,1 +1,3 @@
-Users should be able to drag/drop posts, increase board size based on number of children posts, and clearly indicate popularity of posts at a glance
+- [ ] Posts will dynamically position themselves around parent-post at optimal positions
+- [ ] Hovering over boards will give preview of children posts
+- [ ] Popularity of posts will be clearly indicated at a glance
