@@ -9,5 +9,6 @@
 
 **Bonus Features**
 - [ ] customize posts with background-color, font-color, font-style.
+- [ ] more than one user can edit the board at the same time
 - [ ] create public boards
 - [ ] set due date for problems
