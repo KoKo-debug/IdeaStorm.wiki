@@ -9,14 +9,13 @@ Day 1
 
 
 Day 2
-- create/join organization page - Will
-- CSS organization - Will/Korrey
-- org creator can create boards - Michael
+- create/join organization page - Korrey
+- index organization page w/ main boards - will
+- setup database for org and main baords - Michael
 
 Day 3
-- Index page for Main Boards/Main Board with topic - Will
-- CSS Index page - Korrey
-- Make and link posts - Michael
+- create main-board component - will
+- setup database for posts - Michael
 
 Day 4
 - preview posts on hover - Will
